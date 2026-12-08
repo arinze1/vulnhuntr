@@ -67,7 +67,17 @@ cd vulnhuntr && poetry install
 
 ## Usage
 
-This tool is designed to analyze a GitHub repository for potential remotely exploitable vulnerabilities. Even though the tool requires an API key and the local path to a GitHub repository, the removal of the tool's API key can actually be more effecient for other use cases other than just github repositorys. You may also optionally specify a custom endpoint for the LLM service.
+This tool is designed to analyze a GitHub repository for potential remotely exploitable vulnerabilities. Even though the tool requires an API key and the local path to a GitHub repository, you can actually configure Vulnhuntr to the endpoint of your local model which is actually more effecient than just cloud compute.
+*Better wording- You may also optionally specify a custom endpoint for the LLM service.
+
+Note..
+Vulnhuntr — Pentesting Companion
+
+Vulnhuntr can be used alongside penetration testing and other cybersecurity assessment activities. It provides AI-assisted source-code vulnerability analysis, helping identify potential weaknesses in Python applications that can complement findings from reconnaissance, vulnerability scanning, manual testing, and broader penetration-testing workflows.
+
+Important distinction: Vulnhuntr is primarily a source-code analysis tool, not a live penetration-testing tool. Its findings can help guide and strengthen subsequent security testing.
+
+---
 
 ### Command Line Interface
 
