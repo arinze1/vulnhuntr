@@ -67,13 +67,7 @@ cd vulnhuntr && poetry install
 
 ## Usage
 
-This tool is designed to analyze a GitHub repository for potential remotely exploitable vulnerabilities. The tool requires an API key and the local path to a GitHub repository. You may also optionally specify a custom endpoint for the LLM service.
-
-> [!CAUTION]
-> Always set spending limits or closely monitor costs with the LLM provider you use. This tool has the potential to rack up hefty bills as it tries to fit as much code in the LLMs context window as possible. 
-
-> [!TIP]
-> We recommend using Claude for the LLM. Through testing we have had better results with it over GPT.
+This tool is designed to analyze a GitHub repository for potential remotely exploitable vulnerabilities. Even though the tool requires an API key and the local path to a GitHub repository, the removal of the tool's API key can actually be more effecient for other use cases other than just github repositorys. You may also optionally specify a custom endpoint for the LLM service.
 
 ### Command Line Interface
 
